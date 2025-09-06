@@ -11,6 +11,12 @@ const PostCard = ({ post, onClick, index }) => {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
     >
+      <img
+        src={`https://picsum.photos/id/${post.id}/400/200`}
+        alt={`Image for post ${post.id}`}
+        className="w-full h-auto rounded-lg mb-4 object-cover"
+        loading="lazy"
+      />
       <h3 className="text-lg font-bold text-gray-800 mb-2 truncate">
         {post.title}
       </h3>

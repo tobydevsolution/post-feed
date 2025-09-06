@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
-import SearchBar from "./components/SearchBar.js";
-import PostCard from "./components/PostCard.js";
-import PostModal from "./components/PostModal.js";
+import SearchBar from "./components/SearchBar.jsx";
+import PostCard from "./components/PostCard.jsx";
+import PostModal from "./components/PostModal.jsx";
+import "./styles.css";
 
 // Main App component setup
 export default function App() {
@@ -65,12 +66,12 @@ export default function App() {
     <div className="min-h-screen bg-gray-100 p-8 font-sans">
       <div className="container mx-auto max-w-4xl">
         <h1 className="text-4xl font-bold text-gray-800 text-center mb-8">
-          Post Feed
+          My Post Feed
         </h1>
         <div className="mb-8">
           <SearchBar
-            searchQuery={}
-            setSearchQuery={}
+            searchQuery={searchQuery}
+            setSearchQuery={setSearchQuery}
           />
         </div>
 
@@ -97,7 +98,7 @@ export default function App() {
         )}
       </div>
 
-      <PostModal post={selectedPost} onClose={} />
+      <PostModal post={selectedPost} onClose={handleCloseModal} />
     </div>
   );
 }

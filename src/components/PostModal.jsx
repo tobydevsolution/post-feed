@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 // PostModal Component
 const PostModal = ({ post, onClose }) => {
   return (
+    //applying framer-motion animation
     <AnimatePresence>
       {post && (
         <motion.div
@@ -43,6 +44,12 @@ const PostModal = ({ post, onClose }) => {
                 </svg>
               </button>
             </div>
+            <img
+              src={`https://picsum.photos/id/${post.id}/800/400`}
+              alt={`Image for post ${post.id}`}
+              className="w-full h-auto rounded-lg mb-6 object-cover"
+              loading="lazy"
+            />
             <h2 className="text-3xl font-extrabold text-gray-900 mb-4">
               {post.title}
             </h2>

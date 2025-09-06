@@ -1,1 +1,8 @@
 @import "tailwindcss";
+
+/* Additional custom styles goes here */
+@layer base {
+  body {
+    font-family: "Inter", sans-serif;
+  }
+}
